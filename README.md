@@ -1,16 +1,32 @@
-# task_management_app_provider
+# Task Management App using Provider
 
-A new Flutter project.
+A Flutter-based Task Management application that uses the Provider package
+for state management. The app allows users to add, delete, and update tasks
+with real-time UI updates.
 
-## Getting Started
+## Features
+- Add new tasks
+- Mark tasks as completed
+- Delete tasks
+- State management using Provider
+- Clean and modern UI with orange theme
+- Splash screen
 
-This project is a starting point for a Flutter application.
+## Technologies Used
+- Flutter
+- Dart
+- Provider (State Management)
 
-A few resources to get you started if this is your first Flutter project:
+## Project Structure
+lib/
+- models/
+- providers/
+- screens/
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## How to Run
+1. Clone the repository
+2. Run `flutter pub get`
+3. Run `flutter run`
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Author
+Fatima Abbasi
